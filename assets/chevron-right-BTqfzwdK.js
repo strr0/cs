@@ -1,0 +1,1 @@
+import{c as e}from"./index-P5FiOd37.js";const n={name:"chevron-left",size:24,node:[["path",{d:"m15 18-6-6 6-6",key:"1wnfg3"}]]},a=e(n);const o={name:"chevron-right",size:24,node:[["path",{d:"m9 18 6-6-6-6",key:"mthhwq"}]]},c=e(o);export{a as C,c as a};

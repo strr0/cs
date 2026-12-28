@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/cs/favicon.svg" />
+    <link rel="manifest" href="/cs/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/cs/icons/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="计算机面试刷题：572 道高频面试题，支持分类与标签筛选、刷题自评、模拟组卷、间隔重复复习、Markdown 笔记与离线使用。"
+    />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="CS 刷题" />
+    <title>CS 刷题 · 计算机面试题库</title>
+    <script>
+      // 在渲染前应用主题，避免深色模式闪烁
+      try {
+        var saved = localStorage.getItem('cs-exam:theme')
+        var dark = saved
+          ? saved === 'dark'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (dark) document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/cs/assets/index-P5FiOd37.js"></script>
+    <link rel="stylesheet" crossorigin href="/cs/assets/index-Cr0ZWyZC.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
